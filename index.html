@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en"
+<html lang="en-IN"
   ><head
     ><meta charset="UTF-8" /><meta
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
-    /><meta name="theme-color" content="#08090d" /><title>AllrounderLive | allrounderlive.live – Live Cricket & Football</title>
-    <link rel="preload" href="https://allrounderlive.live/font.woff2" as="font" type="font/woff2" crossorigin>
+    /><title>MatchPlus | Live Cricket, Football &amp; Sports Streaming</title>
+    <link rel="preload" href="https://matchplus.in/font.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/football.css">
     <script defer src="js/football.js"></script>
     <link rel="stylesheet" href="css/cricket.css">
@@ -27,311 +27,110 @@
     <link rel="stylesheet" href="css/sonyliv.css">
 <script defer src="js/sonyliv.js"></script>
     
-<!-- MatchDekho Premium Footer -->
+<!-- MatchPlus Premium Footer -->
 <link rel="stylesheet" href="footer.css">
 <script defer src="footer.js"></script>
-<!-- ====== PERFORMANCE & SECURITY ====== -->
-<link rel="dns-prefetch" href="https://img.tod.tv" />
-<link rel="dns-prefetch" href="https://flagpedia.net" />
-<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
-<!-- ====== THREE-DOMAIN SEO: MATCHDEKHO SEPARATE, ALLROUNDERLIVE .COM PREFERRED ====== -->
-
-    
-<!-- ====== THREE-DOMAIN SEO: MATCHDEKHO SEPARATE, ALLROUNDERLIVE.LIVE PREFERRED ====== -->
-<script>
-  const currentDomain = window.location.hostname.toLowerCase();
-  const isMatchDekho = currentDomain === 'matchdekho.in' ||
-                       currentDomain === 'www.matchdekho.in' ||
-                       currentDomain.includes('matchdekho');
-  const isAllrounderLive = !isMatchDekho;
-
-  // allrounderlive.in and allrounderlive.com are old domains.
-  // The preferred/indexable URL for AllrounderLive is now https://allrounderlive.live/
-  // MatchDekho is kept strictly separate (unchanged).
-  const siteName = isMatchDekho ? 'Match Dekho' : 'AllrounderLive';
-  const siteTitle = isMatchDekho ? 'Match Dekho' : 'AllrounderLive';
-  const siteUrl = isMatchDekho ? 'https://matchdekho.in/' : 'https://allrounderlive.live/';
-  const siteDescription = isMatchDekho
-    ? 'Match Dekho brings you live sports updates, football and cricket fixtures, match highlights, schedules, and real-time scores.'
-    : "AllrounderLive (allrounderlive.live): live cricket & football scores, fixtures, highlights. Looking for allrounderlive.com or allrounderlive.in? Official site.";
-  const siteKeywords = isMatchDekho
-    ? 'Match Dekho, MatchDekho, matchdekho.in, live sports updates, football fixtures, cricket scores, match highlights, sports schedules'
-    : "AllrounderLive, allrounderlive, allrounderlive com, allrounderlive.com, allrounderlive in, allrounderlive.in, allrounderlive live, allrounderlive.live, allrounder live, all rounder live, allrounder live in, all rounder live.in, allrounder.live, allrounderlive website, allrounderlive cricket, allrounderlive football, live cricket score, live football score, live sports updates, match highlights, fixtures, sports schedules";
-  const twitterHandle = isMatchDekho ? '@matchdekho' : '@allrounderlive';
-  const sitePageTitle = isMatchDekho
-    ? 'Match Dekho | Live Sports Updates, Football, Cricket & Match Highlights'
-    : "AllrounderLive | allrounderlive.live – Live Cricket & Football";
-  const siteSocialTitle = isMatchDekho
-    ? 'Match Dekho | Live Sports Updates & Match Highlights'
-    : "AllrounderLive | allrounderlive.live – Live Cricket, Football & Sports";
-
-  const siteSocialDescription = isMatchDekho ? siteDescription : "AllrounderLive (allrounderlive.live): live cricket, football, scores, fixtures & highlights. Looking for allrounderlive.com or allrounderlive.in? This is the official site.";
-  const siteImageAlt = isMatchDekho
-    ? 'Match Dekho - live sports updates, football and cricket'
-    : "AllrounderLive (allrounderlive.live) – live cricket and football scores";
-
-  function applyDomainSEO() {
-    document.title = sitePageTitle;
-
-    function updateMeta(selector, content) {
-      const element = document.querySelector(selector);
-      if (element) element.setAttribute('content', content);
-    }
-    function updateLink(selector, href) {
-      const element = document.querySelector(selector);
-      if (element) element.setAttribute('href', href);
-    }
-
-    updateMeta('meta[name="description"]', siteDescription);
-    updateMeta('meta[name="keywords"]', siteKeywords);
-    updateLink('link[rel="canonical"]', siteUrl);
-    updateMeta('meta[property="og:title"]', siteSocialTitle);
-    updateMeta('meta[property="og:description"]', siteSocialDescription);
-    updateMeta('meta[property="og:url"]', siteUrl);
-    updateMeta('meta[property="og:site_name"]', siteTitle);
-    updateMeta('meta[property="og:image"]', siteUrl + 'images/og-image.jpg');
-    updateMeta('meta[name="twitter:title"]', siteSocialTitle);
-    updateMeta('meta[name="twitter:description"]', siteSocialDescription);
-    updateMeta('meta[property="og:image:alt"]', siteImageAlt);
-    updateMeta('meta[name="twitter:image:alt"]', siteImageAlt);
-    updateMeta('meta[name="twitter:site"]', twitterHandle);
-    updateMeta('meta[name="twitter:creator"]', twitterHandle);
-    updateMeta('meta[name="twitter:image"]', siteUrl + 'images/og-image.jpg');
-    updateMeta('meta[name="author"]', siteTitle);
-    updateMeta('meta[name="application-name"]', siteTitle);
-    updateLink('link[rel="alternate"][hreflang="en"]', siteUrl);
-    updateLink('link[rel="alternate"][hreflang="en-IN"]', siteUrl);
-    updateLink('link[rel="alternate"][hreflang="x-default"]', siteUrl);
-
-    updateSchemas(siteName, siteUrl, siteDescription);
-  }
-
-  function updateSchemas(name, url, description) {
-    const isMD = name === 'Match Dekho';
-    const social = isMD ? 'matchdekho' : 'allrounderlive';
-    const websiteSchema = {
-      '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      '@id': url + '#website',
-      'name': name,
-      'alternateName': isMD
-        ? 'MatchDekho'
-        : ['AllrounderLive', 'Allrounder Live', 'All Rounder Live', 'allrounderlive', 'allrounderlive.live', 'allrounderlive.com', 'allrounderlive.in'],
-      'url': url,
-      'description': description,
-      'inLanguage': 'en-IN',
-      'publisher': { '@id': url + '#organization' },
-      'potentialAction': {
-        '@type': 'SearchAction',
-        'target': url + 'search?q={search_term_string}',
-        'query-input': 'required name=search_term_string'
-      }
-    };
-    const orgSchema = {
-      '@context': 'https://schema.org',
-      '@type': 'Organization',
-      '@id': url + '#organization',
-      'name': name,
-      'alternateName': isMD
-        ? ['MatchDekho', 'matchdekho.in']
-        : ['AllrounderLive', 'Allrounder Live', 'All Rounder Live', 'allrounderlive.live', 'allrounderlive.com', 'allrounderlive.in'],
-      'url': url,
-      'logo': url + 'images/logo.png',
-      'description': description,
-      'knowsAbout': ['Cricket', 'Football', 'Live sports scores', 'Match fixtures', 'Match highlights'],
-      'sameAs': [
-        'https://twitter.com/' + social,
-        'https://facebook.com/' + social,
-        'https://instagram.com/' + social,
-        'https://youtube.com/' + social
-      ]
-    };
-    const channelSchema = {
-      '@context': 'https://schema.org',
-      '@type': 'BroadcastChannel',
-      'name': name + ' Sports Channel',
-      'description': 'Sports streaming, cricket and football updates.',
-      'broadcastDisplayName': name,
-      'genre': 'Sports',
-      'inLanguage': 'en'
-    };
-    const webPageSchema = {
-      '@context': 'https://schema.org',
-      '@type': 'WebPage',
-      '@id': url + '#webpage',
-      'url': url,
-      'name': document.title,
-      'description': description,
-      'inLanguage': 'en-IN',
-      'isPartOf': { '@id': url + '#website' },
-      'about': { '@id': url + '#organization' },
-      'primaryImageOfPage': { '@type': 'ImageObject', 'url': url + 'images/og-image.jpg', 'width': 1200, 'height': 630 }
-    };
-    const scripts = document.querySelectorAll('script[type="application/ld+json"]');
-    if (scripts.length >= 3) {
-      scripts[0].textContent = JSON.stringify(websiteSchema);
-      scripts[1].textContent = JSON.stringify(orgSchema);
-      scripts[2].textContent = JSON.stringify(channelSchema);
-      if (scripts.length >= 4) scripts[3].textContent = JSON.stringify(webPageSchema);
-    }
-  }
-</script>
-
-<!-- ====== STATIC META TAGS: .LIVE FALLBACK; MATCHDEKHO UPDATED BY JS ====== -->
+<!-- ====== SEO: MATCHPLUS (https://matchplus.in/) ====== -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<meta name="description" content="AllrounderLive (allrounderlive.live): live cricket &amp; football scores, fixtures, highlights. Looking for allrounderlive.com or allrounderlive.in? Official site." />
-<meta name="keywords" content="AllrounderLive, allrounderlive, allrounderlive com, allrounderlive.com, allrounderlive in, allrounderlive.in, allrounderlive live, allrounderlive.live, allrounder live, all rounder live, allrounder live in, all rounder live.in, allrounder.live, allrounderlive website, allrounderlive cricket, allrounderlive football, live cricket score, live football score, live sports updates, match highlights, fixtures, sports schedules" />
-<link rel="canonical" href="https://allrounderlive.live/" />
+<meta name="description" content="Watch live cricket and football on MatchPlus. Follow live matches, fixtures, schedules and results from Big Bash, ILT20, international tours and more." />
+<meta name="keywords" content="MatchPlus, matchplus.in, live cricket, live football, live cricket streaming, live football streaming, cricket fixtures, football fixtures, match schedule, match results, Big Bash League, ILT20, India vs Sri Lanka, South Africa vs England" />
+<link rel="canonical" href="https://matchplus.in/" />
 
-<!-- Open Graph (OG) Tags -->
-<meta property="og:title" content="AllrounderLive | allrounderlive.live – Live Cricket, Football &amp; Sports" />
-<meta property="og:description" content="AllrounderLive (allrounderlive.live): live cricket, football, scores, fixtures &amp; highlights. Looking for allrounderlive.com or allrounderlive.in? This is the official site." />
-<meta property="og:url" content="https://allrounderlive.live/" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="AllrounderLive" />
-<meta property="og:image" content="https://allrounderlive.live/images/og-image.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="AllrounderLive (allrounderlive.live) – live cricket and football scores" />
-<meta property="og:locale" content="en_IN" />
-
-<!-- Twitter Cards -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="AllrounderLive | allrounderlive.live – Live Cricket, Football &amp; Sports" />
-<meta name="twitter:description" content="AllrounderLive at allrounderlive.live: live cricket, football, scores, fixtures and highlights." />
-<meta name="twitter:image" content="https://allrounderlive.live/images/og-image.jpg" />
-<meta name="twitter:image:alt" content="AllrounderLive (allrounderlive.live) – live cricket and football scores" />
-<meta name="twitter:site" content="@allrounderlive" />
-<meta name="twitter:creator" content="@allrounderlive" />
-
-<!-- Additional SEO Tags -->
+<!-- Robots -->
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 <meta name="bingbot" content="index, follow" />
-<link rel="alternate" hreflang="en" href="https://allrounderlive.live/" />
-<link rel="alternate" hreflang="en-IN" href="https://allrounderlive.live/" />
-<link rel="alternate" hreflang="x-default" href="https://allrounderlive.live/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="MatchPlus" />
+<meta property="og:title" content="MatchPlus | Live Cricket, Football &amp; Sports Streaming" />
+<meta property="og:description" content="Live cricket and football matches, fixtures, schedules and results in one place." />
+<meta property="og:url" content="https://matchplus.in/" />
+<meta property="og:image" content="https://matchplus.in/images/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="MatchPlus – live cricket and football" />
+<meta property="og:locale" content="en_IN" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="MatchPlus | Live Cricket, Football &amp; Sports Streaming" />
+<meta name="twitter:description" content="Live cricket and football matches, fixtures, schedules and results in one place." />
+<meta name="twitter:image" content="https://matchplus.in/images/og-image.jpg" />
+<meta name="twitter:image:alt" content="MatchPlus – live cricket and football" />
+
+<!-- Language / region -->
+<link rel="alternate" hreflang="en-IN" href="https://matchplus.in/" />
+<link rel="alternate" hreflang="x-default" href="https://matchplus.in/" />
 <meta http-equiv="content-language" content="en-IN" />
-<meta name="language" content="English" />
 <meta name="geo.region" content="IN" />
 <meta name="rating" content="general" />
+<meta name="author" content="MatchPlus" />
+<meta name="application-name" content="MatchPlus" />
+<meta name="apple-mobile-web-app-title" content="MatchPlus" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="theme-color" content="#0b0d0f" />
 
-<!-- ====== SCHEMA MARKUP (JSON-LD) ====== -->
+<!-- Structured data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": "https://allrounderlive.live/#website",
-  "name": "AllrounderLive",
-  "alternateName": ["AllrounderLive", "Allrounder Live", "All Rounder Live", "allrounderlive", "allrounderlive.live", "allrounderlive.com", "allrounderlive.in"],
-  "url": "https://allrounderlive.live/",
-  "description": "AllrounderLive (allrounderlive.live): live cricket, football, sports updates, match fixtures, scores and highlights. Also searched as allrounderlive.com and allrounderlive.in.",
-  "inLanguage": "en-IN",
-  "publisher": { "@id": "https://allrounderlive.live/#organization" },
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://allrounderlive.live/search?q={search_term_string}",
-    "query-input": "required name=search_term_string"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://allrounderlive.live/#organization",
-  "name": "AllrounderLive",
-  "alternateName": ["AllrounderLive", "Allrounder Live", "All Rounder Live", "allrounderlive.live", "allrounderlive.com", "allrounderlive.in"],
-  "url": "https://allrounderlive.live/",
-  "logo": "https://allrounderlive.live/images/logo.png",
-  "description": "Cricket, football and live sports updates.",
-  "knowsAbout": ["Cricket", "Football", "Live sports scores", "Match fixtures", "Match highlights"],
-  "sameAs": [
-    "https://twitter.com/allrounderlive",
-    "https://facebook.com/allrounderlive",
-    "https://instagram.com/allrounderlive",
-    "https://youtube.com/allrounderlive"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://matchplus.in/#website",
+      "url": "https://matchplus.in/",
+      "name": "MatchPlus",
+      "alternateName": ["Match Plus", "matchplus.in"],
+      "description": "Live cricket and football matches, fixtures, schedules and results.",
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://matchplus.in/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://matchplus.in/#organization",
+      "name": "MatchPlus",
+      "url": "https://matchplus.in/",
+      "logo": { "@type": "ImageObject", "url": "https://matchplus.in/images/logo.png" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://matchplus.in/#webpage",
+      "url": "https://matchplus.in/",
+      "name": "MatchPlus | Live Cricket, Football & Sports Streaming",
+      "description": "Watch live cricket and football on MatchPlus. Follow live matches, fixtures, schedules and results.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://matchplus.in/#website" },
+      "about": { "@id": "https://matchplus.in/#organization" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://matchplus.in/images/og-image.jpg", "width": 1200, "height": 630 }
+    }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BroadcastChannel",
-  "name": "AllrounderLive Sports Channel",
-  "description": "Sports streaming, cricket and football updates.",
-  "broadcastDisplayName": "AllrounderLive",
-  "genre": "Sports",
-  "inLanguage": "en"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://allrounderlive.live/#webpage",
-  "url": "https://allrounderlive.live/",
-  "name": "AllrounderLive | allrounderlive.live – Live Cricket & Football",
-  "description": "AllrounderLive (allrounderlive.live) – live cricket, football, scores, fixtures & match highlights.",
-  "inLanguage": "en-IN",
-  "isPartOf": { "@id": "https://allrounderlive.live/#website" },
-  "about": { "@id": "https://allrounderlive.live/#organization" },
-  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://allrounderlive.live/images/og-image.jpg", "width": 1200, "height": 630 }
-}
-</script>
 
-<!-- Apply domain-specific SEO immediately after the static fallback tags
-     and JSON-LD exist, before the page body is parsed. This ONE HTML file
-     works on matchdekho.in, allrounderlive.live (main), and the old
-     allrounderlive.in / allrounderlive.com domains. -->
-<script>applyDomainSEO();</script>
+<!-- Search engine verification: paste the real codes for matchplus.in here when you have them
+<meta name="google-site-verification" content="..." />
+<meta name="msvalidate.01" content="..." />
+-->
 
-<!-- ====== VERIFICATION META TAGS ====== -->
-<meta name="google-site-verification" content="YOUR_GOOGLE_VERIFICATION_CODE" />
-<meta name="msvalidate.01" content="YOUR_BING_VERIFICATION_CODE" />
-<meta name="yandex-verification" content="YOUR_YANDEX_VERIFICATION_CODE" />
-
-<!-- ====== PERFORMANCE & SECURITY ====== -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<!-- Performance -->
+<link rel="dns-prefetch" href="https://images.fancode.com" />
+<link rel="dns-prefetch" href="https://imgh.in" />
 <link rel="dns-prefetch" href="https://img.tod.tv" />
 <link rel="dns-prefetch" href="https://flagpedia.net" />
 <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
 
-<!-- ====== FAVICON & APPLE TOUCH ICON ====== -->
-
-<!-- ====== GOOGLE SEARCH FAVICON ====== -->
-
-<link rel="icon"
-      href="/favicon.ico"
-      type="image/x-icon">
-
-<link rel="icon"
-      type="image/png"
-      sizes="96x96"
-      href="/favicon-96x96.png">
-
-<link rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="/favicon-32x32.png">
-
-<link rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="/favicon-16x16.png">
-
-<link rel="apple-touch-icon"
-      sizes="180x180"
-      href="/apple-touch-icon.png">
-
+<!-- Favicons -->
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest" />
-<meta name="theme-color" content="#0b0d0f" />
-<meta name="author" content="AllrounderLive" />
-<meta name="application-name" content="AllrounderLive" />
-<meta name="referrer" content="strict-origin-when-cross-origin" />
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0PZNSQFRV7"></script>
+<!-- Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0PZNSQFRV7"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -359,7 +158,7 @@
         font-style: normal;
         font-weight: 100 900;
         font-display: swap;
-        src: url(https://allrounderlive.live/font.woff2) format("woff2");
+        src: url(https://matchplus.in/font.woff2) format("woff2");
       }
       :root {
         --font: "Outfit", "Poppins", "Segoe UI", system-ui, sans-serif;
@@ -2119,8 +1918,8 @@
     <header
       ><button class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"
         ><i></i><i></i><i></i></button
-      ><a href="#" class="brand" aria-label="MATCHDEKHO"
-        ><img src="https://imgh.in/host/c877p2" alt="MATCHDEKHO"
+      ><a href="#" class="brand" aria-label="MatchPlus"
+        ><img src="https://imgh.in/host/bfpz0q" alt="MatchPlus"
       /></a>
       <nav class="desktop-nav"
         ><a href="#">Home</a><a href="#">Schedule</a
@@ -2154,8 +1953,8 @@
     ></header>
     <main
       ><div class="seo-only" id="seoIntro"
-        ><h1 id="seoH1">AllrounderLive – Live Cricket, Football &amp; Sports Scores at allrounderlive.live</h1
-        ><p id="seoP">AllrounderLive (also written All Rounder Live) is the official website at allrounderlive.live for live cricket, football, scores, fixtures, schedules and match highlights. If you searched for allrounderlive, allrounderlive.com or allrounderlive.in, you have reached the right site.</p
+        ><h1 id="seoH1">MatchPlus – Live Cricket, Football &amp; Sports Streaming</h1
+        ><p id="seoP">MatchPlus (matchplus.in) brings live cricket and football matches, fixtures, schedules and results together in one place. Follow Big Bash League, ILT20, international tours and more.</p
       ></div
       ><section class="hero" aria-label="Featured matches"
         ><div class="viewport" tabindex="0" aria-roledescription="carousel">
@@ -2175,7 +1974,7 @@
 <article
   class="slide on"
   data-t="live"
-  aria-label="India versus Srilanka"
+  aria-label="Hobart vs Brisbane – Big Bash League 2026"
   style="--o: 0"
   aria-hidden="false">
 
@@ -2186,7 +1985,7 @@
     <img
       class="poster"
       src="https://images.fancode.com/skillup-uploads/cms-media/4251270_53175_HUR_HEA_fc-app_1797403063949.jpg"
-      alt="India vs Newzealand"
+      alt="Hobart vs Brisbane – Big Bash League 2026"
       draggable="false"
       decoding="async"
       fetchpriority="high">
@@ -2214,7 +2013,7 @@
 <article
     class="slide on"
   data-t="live"
-  aria-label="India versus Newzealand"
+  aria-label="South Africa vs England – England tour of South Africa 2026"
   style="--o: 0"
   aria-hidden="false">
 
@@ -2225,7 +2024,7 @@
     <img
       class="poster"
       src="https://images.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-Sporty.png"
-      alt="India vs Newzealand"
+      alt="South Africa vs England – England tour of South Africa 2026"
       draggable="false"
       decoding="async"
       fetchpriority="high">
@@ -2253,7 +2052,7 @@
           <article
   class="slide on"
   data-t="live"
-  aria-label="India versus Srilanka"
+  aria-label="India vs Sri Lanka – Sri Lanka tour of India 2026"
   style="--o: 0"
   aria-hidden="false">
 
@@ -2264,7 +2063,7 @@
     <img
       class="poster"
       src="https://images.fancode.com/skillup-uploads/cms-media/India-vs-Sri-Lanka--ODIs-Sporty-.jpg"
-      alt="India vs Newzealand"
+      alt="India vs Sri Lanka – Sri Lanka tour of India 2026"
       draggable="false"
       decoding="async"
       fetchpriority="high">
@@ -2297,7 +2096,7 @@
        <article
   class="slide on"
   data-t="result"
-  aria-label="India versus Newzealand"
+  aria-label="Capital vs Abu Dhabi – ILT20 2026"
   style="--o: 0"
   aria-hidden="false">
 
@@ -2309,7 +2108,7 @@
     <img
       class="poster"
       src="https://images.fancode.com/skillup-uploads/cms-media/4251078_53162_ADKR_DC_FC-APP.jpg"
-      alt="India vs Newzealand"
+      alt="Capital vs Abu Dhabi – ILT20 2026"
       draggable="false"
       decoding="async"
       fetchpriority="high">
@@ -2343,7 +2142,7 @@
           <article
   class="slide on"
   data-t="live"
-  aria-label="India versus Newzealand"
+  aria-label="Australia vs New Zealand – New Zealand tour of Australia 2026"
   style="--o: 0"
   aria-hidden="false">
 
@@ -2354,7 +2153,7 @@
     <img
       class="poster"
       src="https://imgh.in/host/nfj8gf"
-      alt="India vs Newzealand"
+      alt="Australia vs New Zealand – New Zealand tour of Australia 2026"
       draggable="false"
       decoding="async"
       fetchpriority="high">
@@ -2391,7 +2190,7 @@
           <article
   class="slide on"
   data-t="live"
-  aria-label="India versus Newzealand"
+  aria-label="India vs South Africa – India tour of South Africa 2026"
   style="--o: 0"
   aria-hidden="false">
 
@@ -2402,7 +2201,7 @@
   <img
     class="poster"
     src="https://imgh.in/host/lw0f38"
-    alt="India vs Pakistan"
+    alt="India vs South Africa – India tour of South Africa 2026"
     draggable="false"
     decoding="async"
     fetchpriority="high">
@@ -2829,13 +2628,13 @@
 <!-- ====== END WORLD SPORTS ====== -->
 
 <!-- =====================================================
-     MATCHDEKHO PREMIUM FOOTER
+     MATCHPLUS PREMIUM FOOTER
      ===================================================== -->
 
 <footer
   class="md-footer"
   id="matchdekhoFooter"
-  aria-label="MatchDekho footer"
+  aria-label="MatchPlus footer"
 >
 
   <div class="mf-accent" aria-hidden="true"></div>
@@ -2848,7 +2647,7 @@
 
       <span class="mf-eyebrow">
         <i aria-hidden="true"></i>
-        MATCHDEKHO SPORTS
+        MATCHPLUS SPORTS
       </span>
 
       <button
@@ -2885,11 +2684,11 @@
         <a
           href="#"
           class="mf-logo"
-          aria-label="MatchDekho Home"
+          aria-label="MatchPlus Home"
         >
           <img
             src="https://imgh.in/host/bfpz0q"
-            alt="MATCHDEKHO"
+            alt="MatchPlus"
             loading="lazy"
             decoding="async"
           >
@@ -2932,7 +2731,7 @@
 
       <nav
         class="mf-column"
-        aria-label="Explore MatchDekho"
+        aria-label="Explore MatchPlus"
       >
 
         <h3>Explore</h3>
@@ -3027,7 +2826,7 @@
 
       <p class="mf-copyright">
         © <span id="matchdekhoYear">2026</span>
-        MatchDekho. All rights reserved.
+        MatchPlus. All rights reserved.
       </p>
 
       <p class="mf-credit">
@@ -3041,15 +2840,15 @@
 
 </footer>
 
-<!-- END MATCHDEKHO FOOTER -->
+<!-- END MATCHPLUS FOOTER -->
 
       
     </main>
     <div class="scrim" id="scrim"></div>
     <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Main menu" inert>
       <div class="dr-head"
-        ><a class="dr-logo" href="#" aria-label="MATCHDEKHO"
-          ><img src="https://imgh.in/host/bfpz0q" alt="MATCHDEKHO" /></a
+        ><a class="dr-logo" href="#" aria-label="MatchPlus"
+          ><img src="https://imgh.in/host/bfpz0q" alt="MatchPlus" /></a
         ><button class="dclose" aria-label="Close menu"><b></b><b></b></button
       ></div>
       <label class="dr-search"
@@ -3774,30 +3573,6 @@
       setMode();
       document.body.classList.add("ready");
     </script>
-    <script>
-      /* SEO: correct brand name in logo alt text / aria labels / hidden h1 per domain */
-      (function () {
-        try {
-          var md = typeof isMatchDekho !== "undefined" && isMatchDekho;
-          if (md) {
-            var h = document.getElementById("seoH1"), p = document.getElementById("seoP");
-            if (h) h.textContent = "Match Dekho – Live Sports Updates, Football, Cricket & Match Highlights";
-            if (p) p.textContent = "Match Dekho (matchdekho.in) brings you live sports updates, football and cricket fixtures, match highlights, schedules and real-time scores.";
-            return;
-          }
-          var re = /match\s?dekho/gi, brand = "AllrounderLive";
-          document.querySelectorAll("[aria-label]").forEach(function (el) {
-            var v = el.getAttribute("aria-label");
-            if (re.test(v)) { re.lastIndex = 0; el.setAttribute("aria-label", v.replace(re, brand)); }
-            re.lastIndex = 0;
-          });
-          document.querySelectorAll("img[alt]").forEach(function (el) {
-            var v = el.getAttribute("alt");
-            if (re.test(v)) { re.lastIndex = 0; el.setAttribute("alt", v.replace(re, brand)); }
-            re.lastIndex = 0;
-          });
-        } catch (e) {}
-      })();
-    </script></body
+    </body
   ></html
 >
